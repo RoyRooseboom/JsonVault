@@ -3,6 +3,4 @@ public class JsonVault {
 		Application app = new Application();
 		app.start();
 	}
-
-
 }
